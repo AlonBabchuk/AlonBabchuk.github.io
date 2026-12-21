@@ -7,8 +7,8 @@
   url: https://github.com/AlonBabchuk/prism-safety
 
 - label: Paper
-  title: Gradual drift towards sycophancy
-  text: A psychological perspective on how AI advisers slide from honest help to pleasing.
+  title: "Early Pleasing Drift: The Case for Duty-Anchored Training Standards for AI Advisers"
+  text: A concept paper proposing training standards for AI advisers, anchored in professional duties of care, to address a possible slow drift from helping towards pleasing.
   link_text: Coming soon
 
 - label: Publication

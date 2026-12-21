@@ -19,6 +19,6 @@ Empirical tests of whether frontier AI meets professional duty-of-care standards
 
 ## Papers
 
-**Gradual drift towards sycophancy.** A psychological perspective on how AI advisers slide from honest help to pleasing.
+**Early Pleasing Drift: The Case for Duty-Anchored Training Standards for AI Advisers.** A concept paper proposing training standards for AI advisers, anchored in professional duties of care, to address a possible slow drift from helping towards pleasing.
 
 <p class="placeholder">Coming soon.</p>
